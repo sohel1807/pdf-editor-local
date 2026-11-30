@@ -20,3 +20,9 @@ A simple browser-based PDF editor.
 - Stored uploads are cleaned up automatically.
 
 Scanned and password-protected PDFs are not supported. PDF Studio is not intended for secure redaction.
+
+## Deploy the frontend to Vercel
+
+Set the `MODAL_API_URL` environment variable in the Vercel project to the HTTPS origin of the deployed Modal API, for example `https://your-modal-app.modal.run`. Vercel runs `npm run build`, which copies the frontend into `dist/` and generates `config.js` with that API URL.
+
+The generated `config.js` is public browser code, so only use it for the API URL; do not put secrets in it.

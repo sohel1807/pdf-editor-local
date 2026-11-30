@@ -1,1 +1,1 @@
-window.PDF_API_BASE_URL = "https://sohel1807--simple-pdf-editor-serve.us-east.modal.run";
+window.PDF_API_BASE_URL = "";

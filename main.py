@@ -982,7 +982,7 @@ def serve():
 @app.function(
     image=modal_image,
     volumes={"/data": pdf_volume},
-    schedule=modal.Period(hours=1),
+    schedule=modal.Period(hours=24),
     max_containers=1,
     timeout=300,
 )
